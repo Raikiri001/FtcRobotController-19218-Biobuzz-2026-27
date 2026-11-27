@@ -9,8 +9,6 @@ public class DriveTrain {
     public DriveTrain(DcMotor leftDrive, DcMotor rightDrive) {
         this.leftDrive = leftDrive;
         this.rightDrive = rightDrive;
-
-        this.rightDrive.setDirection(DcMotor.Direction.REVERSE);
     }
 
 
