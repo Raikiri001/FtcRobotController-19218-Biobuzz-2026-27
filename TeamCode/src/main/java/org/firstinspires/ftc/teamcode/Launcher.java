@@ -9,7 +9,7 @@ public class Launcher {
     private static final double FEEDER_ON_POWER = 1.0;
     private static final double FEEDER_REVERSE_POWER = -1.0;
     private static final double OFF_POWER = 0.0;
-    private static final double VELOCITY_TOLERANCE = 20;
+    private static final double VELOCITY_TOLERANCE = 50; // same window as MainAuto
 
     private static final double[] TARGET_VELOCITIES = {900, 1160, 1400};
     private int velocityIndex = 1;

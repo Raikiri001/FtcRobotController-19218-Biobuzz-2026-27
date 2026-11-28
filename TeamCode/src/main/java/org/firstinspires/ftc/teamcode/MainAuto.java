@@ -36,7 +36,7 @@ public class MainAuto extends LinearOpMode {
     intakeMotor = hardwareMap.get(DcMotor.class, "intakeMotor");
 
     // Put initialization blocks here.
-    rightDrive.setDirection(DcMotor.Direction.REVERSE);
+    // No motor reversal here, to match DriveTrain (teleop), which drives straight without it.
     flywheel.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
     targetVelocity = 1160;
     autoTimer = new ElapsedTime();

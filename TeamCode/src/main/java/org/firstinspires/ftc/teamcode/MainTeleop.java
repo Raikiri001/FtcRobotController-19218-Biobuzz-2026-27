@@ -96,8 +96,11 @@ public class MainTeleop extends LinearOpMode {
         } else if (gamepadIM.leftBumperHeld()) {
             launcher.flywheelOn();
 
+            // Re-check every loop so the feeder pauses while the flywheel recovers after a shot.
             if (launcher.isAtSpeed()) {
                 launcher.feederOn();
+            } else {
+                launcher.feederOff();
             }
 
         } else if (gamepadIM.dPadUpHeld()) {
