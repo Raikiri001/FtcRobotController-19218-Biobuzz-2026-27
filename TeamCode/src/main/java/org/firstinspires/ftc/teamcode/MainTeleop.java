@@ -58,10 +58,10 @@ public class MainTeleop extends LinearOpMode {
     }
 
     private void controlIntake() {
-        if (gamepadIM.rightBumperHeld()) {
+        if (gamepadIM.leftTriggerHeld()) {
             intake.intakeIn();
 
-        } else if (gamepadIM.rightTriggerHeld()) {
+        } else if (gamepadIM.leftBumperHeld()) {
             intake.intakeOut();
 
         } else {
@@ -93,7 +93,7 @@ public class MainTeleop extends LinearOpMode {
         } else if (gamepadIM.xHeld()) {
             launcher.flywheelReverse();
 
-        } else if (gamepadIM.leftBumperHeld()) {
+        } else if (gamepadIM.rightTriggerHeld()) {
             launcher.flywheelOn();
 
             if (launcher.isAtSpeed()) {
